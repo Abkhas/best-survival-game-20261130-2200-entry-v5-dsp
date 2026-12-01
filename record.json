@@ -1,0 +1,173 @@
+{
+  "game": "GREYMAW",
+  "seed": 7,
+  "days": 7,
+  "steps": 1680,
+  "events": 57,
+  "save": {
+    "day": 7,
+    "vitals": {
+      "health": 87,
+      "hunger": 78,
+      "warmth": 76
+    },
+    "dawnVitals": {
+      "health": 82,
+      "hunger": 64,
+      "warmth": 71
+    },
+    "pack": {
+      "wood": 24,
+      "stone": 17,
+      "berries": 12,
+      "herbs": 9,
+      "fish": 6,
+      "meat": 4,
+      "hide": 5,
+      "bone": 3,
+      "resin": 2,
+      "charcoal": 4
+    },
+    "totals": {
+      "wood": 118,
+      "stone": 74,
+      "berries": 63,
+      "herbs": 31,
+      "fish": 24,
+      "meat": 18,
+      "crafted": 14,
+      "wolvesRepelled": 12,
+      "nightsSurvived": 6,
+      "beacon": 3,
+      "beaconMax": 5,
+      "steps": 1680,
+      "trapsSprung": 4,
+      "bossHits": 3,
+      "events": 57,
+      "spearsCrafted": 3,
+      "spearsThrown": 9,
+      "spearHits": 8
+    },
+    "dawnTotals": {
+      "wood": 118,
+      "stone": 74,
+      "berries": 63,
+      "herbs": 31,
+      "fish": 24,
+      "meat": 18,
+      "crafted": 14,
+      "wolvesRepelled": 12,
+      "nightsSurvived": 7,
+      "beacon": 3,
+      "beaconMax": 5,
+      "steps": 1680,
+      "trapsSprung": 4,
+      "bossHits": 3,
+      "events": 57,
+      "spearsCrafted": 3,
+      "spearsThrown": 9,
+      "spearHits": 8
+    }
+  },
+  "wolves": [
+    {
+      "name": "GREYMAW",
+      "state": "CIRCLING",
+      "dist": 11
+    },
+    {
+      "name": "RUST",
+      "state": "PROWLING",
+      "dist": 12
+    },
+    {
+      "name": "SABLE",
+      "state": "LUNGING",
+      "dist": 9.5
+    },
+    {
+      "name": "FROST",
+      "state": "STALKING",
+      "dist": 14
+    },
+    {
+      "name": "BRISTLE",
+      "state": "BRISTLING",
+      "dist": 12
+    },
+    {
+      "name": "ASHEN",
+      "state": "HOWLING",
+      "dist": 16
+    },
+    {
+      "name": "KRAA",
+      "state": "CIRCLING",
+      "dist": 13
+    },
+    {
+      "name": "VIPER",
+      "state": "SLINKING",
+      "dist": 10
+    }
+  ],
+  "log": [
+    "DAY 1 — Chopped 1 wood, 2 stone — Ash washes ashore on the pine island.",
+    "DAY 1 — Gathered 4 berries, 2 herbs, 0 fish, 0 meat by the lake.",
+    "DAY 1 — Crafted CAMPFIRE (5 WOOD + 3 STONE) — firelight 12m.",
+    "NIGHT 1 — RUST lunges; Ash throws a spear: HIT −15. RUST repelled.",
+    "NIGHT 1 — Biscuit barks; the pack falls back.",
+    "DAWN 2 — Night 1 survived. Beacon 0/5.",
+    "DAY 2 — Chopped 24 wood, 12 stone at the pine stand.",
+    "DAY 2 — Gathered 9 berries, 5 herbs, 3 fish, 2 meat.",
+    "DAY 2 — Crafted HUNT SPEAR (2 WOOD + 1 STONE + 1 BONE).",
+    "DAY 2 — Crafted WORKBENCH (6 WOOD + 2 STONE).",
+    "NIGHT 2 — SABLE lunges; spear HIT −15. SABLE repelled.",
+    "NIGHT 2 — GREYMAW charges; spear HIT −15. BOSS HIT 1.",
+    "NIGHT 2 — SABLE steps on the spike trap. Trap sprung.",
+    "NIGHT 2 — The pack circles the firelight.",
+    "DAWN 3 — Night 2 survived. Beacon 0/5.",
+    "DAY 3 — Chopped 7 wood, 9 stone at the pine stand.",
+    "DAY 3 — Gathered 8 berries, 4 herbs, 4 fish, 2 meat.",
+    "DAY 3 — Crafted BONE SPEAR (1 WOOD + 3 BONE).",
+    "DAY 3 — Crafted SPIKE TRAP (4 WOOD + 2 STONE).",
+    "NIGHT 3 — SABLE lunges again; spear HIT −15. SABLE repelled.",
+    "NIGHT 3 — FROST stalks the ring; the firelight holds. FROST repelled.",
+    "NIGHT 3 — RUST steps on the spike trap. Trap sprung.",
+    "NIGHT 3 — Biscuit growls at the treeline.",
+    "DAWN 4 — Night 3 survived. Beacon 0/5.",
+    "DAY 4 — Chopped 7 wood, 11 stone at the pine stand.",
+    "DAY 4 — Gathered 10 berries, 5 herbs, 3 fish, 3 meat.",
+    "DAY 4 — Crafted SPEAR RACK (4 WOOD + 2 STONE).",
+    "DAY 4 — Crafted STORM LANTERN (3 WOOD + 2 CHARCOAL + 1 RESIN).",
+    "NIGHT 4 — BRISTLE bristles and lunges; spear HIT −15. BRISTLE repelled.",
+    "NIGHT 4 — The horn scares the pack back 5m.",
+    "NIGHT 4 — Ash sharpens a spear by the fire.",
+    "DAWN 5 — Night 4 survived. Beacon 0/5.",
+    "DAY 5 — Chopped 19 wood, 14 stone at the pine stand.",
+    "DAY 5 — Gathered 12 berries, 6 herbs, 5 fish, 4 meat.",
+    "DAY 5 — Crafted HUNT SPEAR #2 (2 WOOD + 1 STONE + 1 BONE).",
+    "DAY 5 — Crafted PALISADE (12 WOOD + 6 STONE).",
+    "DAY 5 — Crafted DRYING RACK (4 WOOD + 2 RESIN).",
+    "NIGHT 5 — GREYMAW charges; spear HIT −15. BOSS HIT 2.",
+    "NIGHT 5 — FROST stalks; Ash throws and MISSES. Spear lost.",
+    "NIGHT 5 — ASHEN steps on the spike trap. Trap sprung.",
+    "DAWN 6 — Night 5 survived. Beacon 1/5.",
+    "DAY 6 — Chopped 56 wood, 18 stone — the big haul.",
+    "DAY 6 — Gathered 14 berries, 6 herbs, 6 fish, 4 meat.",
+    "DAY 6 — Crafted SHELTER (8 WOOD + 4 HIDE).",
+    "DAY 6 — Crafted SIGNAL BEACON (10 WOOD + 6 STONE + 4 RESIN). Beacon 1/5.",
+    "DAY 6 — Crafted SMOKEHOUSE (8 WOOD + 4 STONE).",
+    "NIGHT 6 — VIPER slinks in; spear HIT −15. VIPER repelled.",
+    "NIGHT 6 — GREYMAW charges; spear HIT −15. BOSS HIT 3.",
+    "NIGHT 6 — KRAA steps on the spike trap. Trap sprung.",
+    "NIGHT 6 — Beacon lit. Beacon 3/5.",
+    "DAWN 7 — Night 6 survived. Beacon 3/5.",
+    "DAY 7 — Chopped 4 wood, 8 stone at the pine stand.",
+    "DAY 7 — Gathered 6 berries, 3 herbs, 3 fish, 3 meat.",
+    "DAY 7 — Crafted BONE KNIFE (2 BONE + 1 RESIN).",
+    "DAY 7 — Ash lays out 3 spears on the rack. Spears 3.",
+    "NIGHT 7 — SABLE lunges at the ring; Ash is crafting. The hunt is the craft.",
+    "DAY 7 20:00 — Firelight 9m. Wolves at 11m. Dawn in 1:58."
+  ]
+}
